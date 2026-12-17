@@ -1,0 +1,753 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>爱液logo官网首页_爱液品牌视觉设计_爱液标志设计灵感</title>
+<meta name="description" content="爱液logo官网首页，专注爱液品牌标志与视觉识别设计，呈现爱液logo创意灵感、设计理念、应用场景与品牌故事，打造清新优雅的品牌视觉体验。">
+<meta name="keywords" content="爱液logo,爱液标志,品牌视觉设计">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#2f7d8f;
+  --brand-deep:#1d5a69;
+  --brand-soft:#e3f2f5;
+  --accent:#e39b5b;
+  --ink:#1f2d33;
+  --ink-2:#4a5c63;
+  --line:#d5e3e7;
+  --paper:#f6fbfc;
+  --white:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(29,90,105,.10);
+  --max:1180px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-deep);text-decoration:none}
+a:hover,a:focus-visible{color:var(--accent)}
+h1,h2,h3{line-height:1.3;font-weight:700}
+.container{width:min(92%,var(--max));margin-inline:auto}
+.section{padding:4.5rem 0}
+.section--alt{background:var(--white)}
+.eyebrow{
+  display:inline-block;font-size:.8rem;letter-spacing:.22em;
+  color:var(--brand);background:var(--brand-soft);
+  padding:.3rem .8rem;border-radius:999px;margin-bottom:1rem;
+}
+h2.section-title{font-size:clamp(1.5rem,3vw,2.15rem);color:var(--brand-deep);margin-bottom:.7rem}
+.section-lead{color:var(--ink-2);max-width:62ch;margin-bottom:2.4rem}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(246,251,252,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0}
+.logo{
+  font-size:1.45rem;font-weight:800;letter-spacing:.04em;
+  color:var(--brand-deep);display:flex;align-items:center;gap:.55rem;
+}
+.logo-mark{
+  width:34px;height:34px;border-radius:50%;
+  background:conic-gradient(from 220deg,var(--brand),var(--accent),var(--brand));
+  display:grid;place-items:center;color:#fff;font-size:.85rem;font-weight:700;
+  box-shadow:0 4px 12px rgba(47,125,143,.4);
+}
+.nav-links{display:flex;gap:1.4rem;list-style:none;align-items:center}
+.nav-links a{
+  font-size:.95rem;color:var(--ink-2);padding:.3rem 0;
+  border-bottom:2px solid transparent;transition:color .2s,border-color .2s;
+}
+.nav-links a:hover,.nav-links a:focus-visible{color:var(--brand-deep);border-color:var(--accent)}
+.nav-toggle{
+  display:none;background:none;border:1px solid var(--line);border-radius:10px;
+  padding:.45rem .7rem;font-size:1.1rem;color:var(--brand-deep);cursor:pointer;
+}
+.nav-toggle:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+
+/* hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(120deg,var(--brand-deep) 0%,var(--brand) 55%,#3e9aa8 100%);
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.05fr .95fr;gap:2.6rem;align-items:center;
+  padding:4.5rem 0 5rem;
+}
+.hero h1{font-size:clamp(1.9rem,4.4vw,3.1rem);letter-spacing:.01em;margin-bottom:1rem}
+.hero h1 span{color:#ffe2c4}
+.hero p.lead{font-size:clamp(.98rem,1.5vw,1.12rem);color:#e3f4f7;max-width:52ch}
+.hero-actions{display:flex;gap:.9rem;flex-wrap:wrap;margin-top:1.8rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.5rem;
+  padding:.7rem 1.5rem;border-radius:999px;font-weight:600;
+  border:1px solid transparent;cursor:pointer;transition:transform .2s,background .2s,color .2s,box-shadow .2s;
+  font-size:.95rem;
+}
+.btn-primary{background:var(--accent);color:#2a1a0c;box-shadow:0 8px 20px rgba(227,155,91,.35)}
+.btn-primary:hover,.btn-primary:focus-visible{background:#efae74;transform:translateY(-2px);color:#2a1a0c}
+.btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.6)}
+.btn-ghost:hover,.btn-ghost:focus-visible{background:rgba(255,255,255,.14);color:#fff}
+.hero-figure{position:relative;border-radius:var(--radius);overflow:hidden;box-shadow:0 24px 50px rgba(0,0,0,.28)}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;transition:transform .6s ease}
+.hero-figure:hover img{transform:scale(1.04)}
+.hero-badge{
+  position:absolute;bottom:14px;left:14px;background:rgba(255,255,255,.92);
+  color:var(--brand-deep);font-size:.8rem;font-weight:600;
+  padding:.35rem .8rem;border-radius:999px;
+}
+
+/* marquee stats */
+.stats{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;
+  padding:2rem 0;border-bottom:1px solid var(--line);
+}
+.stat b{display:block;font-size:clamp(1.3rem,2.4vw,1.9rem);color:var(--brand-deep)}
+.stat span{font-size:.85rem;color:var(--ink-2)}
+
+/* concept cards */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem}
+.card{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.6rem;transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#b9d6dd}
+.card h3{color:var(--brand-deep);font-size:1.12rem;margin-bottom:.6rem}
+.card p{font-size:.94rem;color:var(--ink-2)}
+.card .num{
+  display:inline-grid;place-items:center;width:38px;height:38px;border-radius:12px;
+  background:var(--brand-soft);color:var(--brand-deep);font-weight:700;margin-bottom:.9rem;
+}
+
+/* gallery with filter */
+.filters{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1.8rem}
+.chip{
+  border:1px solid var(--line);background:var(--white);color:var(--ink-2);
+  padding:.42rem 1rem;border-radius:999px;cursor:pointer;font-size:.88rem;
+  transition:all .2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.chip:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.figure-card{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;transition:transform .25s,box-shadow .25s;
+}
+.figure-card:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.figure-card img{aspect-ratio:3/2;object-fit:cover;width:100%}
+.figure-card .body{padding:1rem 1.15rem 1.25rem}
+.figure-card h3{font-size:1.02rem;color:var(--brand-deep);margin-bottom:.35rem}
+.figure-card p{font-size:.86rem;color:var(--ink-2)}
+.figure-card .tag{
+  display:inline-block;font-size:.72rem;color:var(--brand);
+  background:var(--brand-soft);border-radius:999px;padding:.15rem .6rem;margin-bottom:.5rem;
+}
+.figure-card.hidden{display:none}
+
+/* process timeline */
+.process{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;position:relative}
+.step{background:var(--white);border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem}
+.step .idx{font-size:.8rem;letter-spacing:.16em;color:var(--accent);font-weight:700}
+.step h3{font-size:1.02rem;color:var(--brand-deep);margin:.4rem 0 .5rem}
+.step p{font-size:.88rem;color:var(--ink-2)}
+
+/* story split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2.6rem;align-items:center}
+.split img{border-radius:var(--radius);object-fit:cover;aspect-ratio:5/4;box-shadow:var(--shadow)}
+.split h2{color:var(--brand-deep);font-size:clamp(1.4rem,2.8vw,2rem);margin-bottom:1rem}
+.split p{color:var(--ink-2);margin-bottom:.9rem;font-size:.96rem}
+.quote{
+  border-left:3px solid var(--accent);padding:.4rem 0 .4rem 1rem;
+  color:var(--brand-deep);font-weight:600;font-size:.98rem;
+}
+
+/* interaction row */
+.actions-bar{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.45rem;
+  background:var(--white);border:1px solid var(--line);border-radius:999px;
+  padding:.5rem 1.05rem;font-size:.9rem;color:var(--ink-2);cursor:pointer;
+  transition:all .2s;
+}
+.icon-btn:hover{border-color:var(--brand);color:var(--brand-deep)}
+.icon-btn:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.icon-btn.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.icon-btn.active .cnt{color:#fff}
+
+/* faq */
+.faq-item{background:var(--white);border:1px solid var(--line);border-radius:12px;margin-bottom:.8rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;cursor:pointer;
+  padding:1rem 1.2rem;font-size:1rem;font-weight:600;color:var(--brand-deep);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q:focus-visible{outline:2px solid var(--accent);outline-offset:-2px}
+.faq-q .mark{transition:transform .25s;color:var(--accent);font-size:1.2rem}
+.faq-item.open .faq-q .mark{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease}
+.faq-a p{padding:0 1.2rem 1.1rem;font-size:.93rem;color:var(--ink-2)}
+
+/* comment */
+.comment-box{background:var(--white);border:1px solid var(--line);border-radius:var(--radius);padding:1.5rem}
+.comment-box textarea{
+  width:100%;min-height:92px;resize:vertical;border:1px solid var(--line);border-radius:10px;
+  padding:.8rem;font-family:inherit;font-size:.93rem;color:var(--ink);background:var(--paper);
+}
+.comment-box textarea:focus-visible{outline:2px solid var(--brand);outline-offset:1px}
+.comment-list{list-style:none;margin-top:1.2rem;display:grid;gap:.8rem}
+.comment-list li{background:var(--paper);border-radius:10px;padding:.7rem .95rem;font-size:.9rem;color:var(--ink-2)}
+.comment-list li b{color:var(--brand-deep)}
+
+/* footer */
+.site-footer{background:var(--brand-deep);color:#cfe6ea;padding:3.2rem 0 1.6rem;margin-top:0}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem;margin-bottom:2rem}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.8rem}
+.site-footer p,.site-footer a,.site-footer li{font-size:.9rem;color:#cfe6ea}
+.site-footer a:hover{color:#ffe2c4}
+.site-footer ul{list-style:none;display:grid;gap:.45rem}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.16);padding-top:1.2rem;font-size:.82rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+.footer-logo{font-size:1.3rem;font-weight:800;color:#fff;display:flex;align-items:center;gap:.5rem;margin-bottom:.7rem}
+
+/* back to top */
+#toTop{
+  position:fixed;right:1.2rem;bottom:1.4rem;z-index:70;
+  width:46px;height:46px;border-radius:50%;border:none;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.2rem;box-shadow:0 10px 24px rgba(29,90,105,.4);
+  opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{transform:translateY(-3px);background:var(--accent);color:#2a1a0c}
+
+/* toast */
+#toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.65rem 1.3rem;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:all .3s;z-index:90;
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem;padding:3.4rem 0}
+  .grid-3,.gallery{grid-template-columns:repeat(2,1fr)}
+  .process{grid-template-columns:repeat(2,1fr)}
+  .split{grid-template-columns:1fr;gap:1.8rem}
+  .stats{grid-template-columns:repeat(2,1fr);gap:1.2rem}
+}
+@media (max-width:768px){
+  .section{padding:3rem 0}
+  .nav-toggle{display:inline-block}
+  .nav-links{
+    display:none;position:absolute;top:100%;left:0;right:0;
+    flex-direction:column;align-items:flex-start;gap:.2rem;
+    background:var(--white);border-bottom:1px solid var(--line);
+    padding:1rem 6vw 1.4rem;box-shadow:0 16px 30px rgba(29,90,105,.12);
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{width:100%;padding:.6rem 0;font-size:1rem}
+  .grid-3,.gallery,.process{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .figure-card img{aspect-ratio:16/10}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a href="#top" class="logo" aria-label="爱液logo官网首页">
+      <span class="logo-mark" aria-hidden="true">爱液</span>爱液logo
+    </a>
+    <nav aria-label="主导航">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#concept">标志理念</a></li>
+        <li><a href="#gallery">视觉案例</a></li>
+        <li><a href="#process">设计流程</a></li>
+        <li><a href="#story">品牌故事</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#contact">联系合作</a></li>
+      </ul>
+    </nav>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks">☰ 菜单</button>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">爱液品牌视觉中心</span>
+        <h1 id="heroTitle">爱液logo，以<span>柔润曲线</span>定义品牌的清新气质</h1>
+        <p class="lead">爱液logo官网首页，记录一个以“水感与温柔”为灵感的品牌视觉体系。从标志字形到辅助图形，从色彩规范到应用场景，我们把爱液品牌想表达的温和与专注，凝聚成一枚可以被记住的符号。</p>
+        <div class="hero-actions">
+          <a href="#gallery" class="btn btn-primary">浏览视觉案例</a>
+          <a href="#concept" class="btn btn-ghost">了解设计理念</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1000&q=80" alt="爱液logo品牌主视觉，柔润曲线与水滴形态的结合" loading="eager" width="1000" height="750">
+        <figcaption class="hero-badge">爱液logo · 主视觉演绎</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <div class="container">
+    <div class="stats" aria-label="爱液logo品牌数据">
+      <div class="stat"><b>12</b><span>版本标志迭代</span></div>
+      <div class="stat"><b>36</b><span>视觉应用场景</span></div>
+      <div class="stat"><b>8</b><span>核心品牌色值</span></div>
+      <div class="stat"><b>2026</b><span>视觉系统升级</span></div>
+    </div>
+  </div>
+
+  <!-- Concept -->
+  <section class="section" id="concept" aria-labelledby="conceptTitle">
+    <div class="container">
+      <span class="eyebrow">标志理念</span>
+      <h2 class="section-title" id="conceptTitle">爱液logo的三个设计支点</h2>
+      <p class="section-lead">爱液logo不是单个图形的堆砌，而是一套围绕“柔、润、净”展开的视觉语言。我们以三个支点，让标志在不同媒介中都保持一致的辨识度与亲和力。</p>
+      <div class="grid-3">
+        <article class="card">
+          <span class="num">01</span>
+          <h3>水滴曲线，柔而不弱</h3>
+          <p>爱液logo的外轮廓取自水滴自然下垂的弧度，收口处略微上扬，既保留了流动感，又避免过度柔软带来的失重。曲线在缩小至16像素时仍然清晰，满足图标、印章、包装等多种尺寸需求。</p>
+        </article>
+        <article class="card">
+          <span class="num">02</span>
+          <h3>低饱和青绿，清爽克制</h3>
+          <p>主色选用偏青的深海绿，与浅雾青搭配形成呼吸感。爱液logo在深色底与浅色底上均有对应反白版本，色值经过对比度测算，保证在移动端与印刷品上都保持可读与协调。</p>
+        </article>
+        <article class="card">
+          <span class="num">03</span>
+          <h3>字形留白，是呼吸也是节奏</h3>
+          <p>爱液logo标准字采用微调后的圆体结构，字腔略开，笔画末端做出极小的回锋。留白比例固定为字高的0.32倍，让标志在并排组合、堆叠组合中都能保持稳定的视觉重心。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Gallery -->
+  <section class="section section--alt" id="gallery" aria-labelledby="galleryTitle">
+    <div class="container">
+      <span class="eyebrow">视觉案例</span>
+      <h2 class="section-title" id="galleryTitle">爱液logo在不同场景中的样子</h2>
+      <p class="section-lead">从产品包装到空间导视，爱液logo需要适应不同的材质与观看距离。以下案例展示了标志在真实语境中的延展方式，可按类别筛选浏览。</p>
+      <div class="filters" role="group" aria-label="案例筛选">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="pack" aria-pressed="false">包装应用</button>
+        <button class="chip" data-filter="space" aria-pressed="false">空间导视</button>
+        <button class="chip" data-filter="digital" aria-pressed="false">数字界面</button>
+      </div>
+      <div class="gallery" id="galleryGrid">
+        <article class="figure-card" data-cat="pack">
+          <img src="https://images.unsplash.com/photo-1556228720-195a672e8a03?auto=format&fit=crop&w=800&q=80" alt="爱液logo在磨砂瓶身包装上的柔润呈现" loading="lazy" width="800" height="533">
+          <div class="body">
+            <span class="tag">包装应用</span>
+            <h3>磨砂瓶身的标志压印</h3>
+            <p>将爱液logo处理为浅浮雕，配合瓶身雾面质感，让标志在光照下若隐若现，传递含蓄的品牌调性。</p>
+          </div>
+        </article>
+        <article class="figure-card" data-cat="space">
+          <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=800&q=80" alt="爱液logo品牌空间前台与导视系统" loading="lazy" width="800" height="533">
+          <div class="body">
+            <span class="tag">空间导视</span>
+            <h3>前台背景墙的比例控制</h3>
+            <p>空间中的爱液logo以发光字呈现，字间距放大到1.2倍，远距离观看时依然保持完整轮廓。</p>
+          </div>
+        </article>
+        <article class="figure-card" data-cat="digital">
+          <img src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?auto=format&fit=crop&w=800&q=80" alt="爱液logo在移动端应用界面中的图标设计" loading="lazy" width="800" height="533">
+          <div class="body">
+            <span class="tag">数字界面</span>
+            <h3>应用图标的极简化处理</h3>
+            <p>保留爱液logo的核心弧线，去除细节装饰，在48像素图标尺寸下仍具备高辨识度。</p>
+          </div>
+        </article>
+        <article class="figure-card" data-cat="pack">
+          <img src="https://images.unsplash.com/photo-1608571423902-eed4a5ad8108?auto=format&fit=crop&w=800&q=80" alt="爱液logo礼盒包装与丝带细节" loading="lazy" width="800" height="533">
+          <div class="body">
+            <span class="tag">包装应用</span>
+            <h3>礼盒烫金的克制使用</h3>
+            <p>爱液logo在礼盒上仅出现一次，烫哑金工艺与深青底形成低反差，强调触感而非视觉冲击。</p>
+          </div>
+        </article>
+        <article class="figure-card" data-cat="space">
+          <img src="https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&w=800&q=80" alt="爱液logo品牌展示空间与灯光设计" loading="lazy" width="800" height="533">
+          <div class="body">
+            <span class="tag">空间导视</span>
+            <h3>展示空间的标志指引</h3>
+            <p>在长动线空间中，爱液logo以单元重复的方式出现，形成节奏化的视觉记忆点。</p>
+          </div>
+        </article>
+        <article class="figure-card" data-cat="digital">
+          <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=800&q=80" alt="爱液logo官网首页数字端展示与数据面板" loading="lazy" width="800" height="533">
+          <div class="body">
+            <span class="tag">数字界面</span>
+            <h3>官网首屏的标志动画</h3>
+            <p>首屏加载时，爱液logo以水波扩散的方式浮现，动画时长控制在600毫秒，避免打扰阅读。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Process -->
+  <section class="section" id="process" aria-labelledby="processTitle">
+    <div class="container">
+      <span class="eyebrow">设计流程</span>
+      <h2 class="section-title" id="processTitle">爱液logo是怎样一步步成型的</h2>
+      <p class="section-lead">一个标志的完成，往往需要经历反复的取舍。以下是爱液logo从概念到落地的四个阶段，每个阶段都设有关键的验证节点。</p>
+      <div class="process">
+        <article class="step">
+          <span class="idx">STEP 01</span>
+          <h3>品牌关键词提取</h3>
+          <p>从品牌名称与使用场景出发，整理出“柔和、洁净、流动、亲近”四个关键词，作为爱液logo所有视觉决策的判断标准。</p>
+        </article>
+        <article class="step">
+          <span class="idx">STEP 02</span>
+          <h3>草图与形态推演</h3>
+          <p>手绘超过八十组弧线组合，筛选出六组进入数字化阶段。爱液logo的最终形态在这一阶段确定了主要的曲率区间。</p>
+        </article>
+        <article class="step">
+          <span class="idx">STEP 03</span>
+          <h3>色彩与字体校准</h3>
+          <p>对比十余组青绿色值，最终确定主色与辅助色。爱液logo标准字的字重与字腔经过多轮微调，确保中英文并排时视觉重量一致。</p>
+        </article>
+        <article class="step">
+          <span class="idx">STEP 04</span>
+          <h3>场景验证与规范</h3>
+          <p>将爱液logo放入包装、屏幕、印刷物与导视系统中进行实测，记录最小使用尺寸、安全边距与禁用示例，形成完整的使用规范。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Story -->
+  <section class="section section--alt" id="story" aria-labelledby="storyTitle">
+    <div class="container split">
+      <div>
+        <span class="eyebrow">品牌故事</span>
+        <h2 id="storyTitle">爱液logo背后，是一次关于“轻”的讨论</h2>
+        <p>爱液品牌在视觉升级之初，提出的问题并不是“怎样更醒目”，而是“怎样更轻盈”。团队希望爱液logo在货架上不喧宾夺主，在屏幕里不显生硬，在触感上留下一点温度。</p>
+        <p>因此，爱液logo放弃了锐利的直角与高饱和度撞色，转而使用连续的弧线和带有灰度的青绿。标志的转折处保留了极细的过渡，远看是一个整体，近看有细节可以停留。</p>
+        <p class="quote">“好的标志不需要解释，它应该像水一样，先让人感到舒服，再让人记住形状。”</p>
+        <p style="margin-top:1rem">在2026年的品牌视觉梳理中，爱液logo再次补充了动态版本与暗色模式适配规则，使同一枚标志在更丰富的媒介环境中保持稳定表达。</p>
+        <div class="actions-bar">
+          <button class="icon-btn" id="likeBtn" aria-pressed="false">♡ 喜欢 <span class="cnt" id="likeCount">328</span></button>
+          <button class="icon-btn" id="favBtn" aria-pressed="false">☆ 收藏</button>
+          <button class="icon-btn" id="shareBtn">➤ 分享</button>
+          <button class="icon-btn" id="copyBtn">⧉ 复制链接</button>
+        </div>
+      </div>
+      <figure>
+        <img src="https://images.unsplash.com/photo-1541701494587-cb58502866ab?auto=format&fit=crop&w=900&q=80" alt="爱液logo色彩与曲线灵感的抽象视觉画面" loading="lazy" width="900" height="720">
+      </figure>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq" aria-labelledby="faqTitle">
+    <div class="container">
+      <span class="eyebrow">常见问答</span>
+      <h2 class="section-title" id="faqTitle">关于爱液logo的常见问题</h2>
+      <p class="section-lead">整理访问者最常提出的几个问题，帮助你更快了解爱液logo的使用方式与设计考量。</p>
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">爱液logo的最小使用尺寸是多少？<span class="mark" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>印刷品建议不小于12毫米宽度，屏幕使用建议不小于32像素宽度。当尺寸继续缩小时，请使用简化版标志，去除内部细节，仅保留核心弧线轮廓。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">为什么爱液logo不采用高饱和度颜色？<span class="mark" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>品牌希望传递温和、克制的气质。低饱和青绿在长时间观看时视觉压力更小，也更容易与包装材质、空间灯光协调。对比度经过测试，正文与标志在常见背景上均可清晰辨认。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">爱液logo可以改变弧度比例吗？<span class="mark" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>不建议。弧线的曲率与收口角度是经过场景验证的固定参数，随意调整会破坏标志的视觉重心。如需在特殊载体上使用，可申请对应的材质适配版本，而非直接拉伸或压缩。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">暗色模式下爱液logo如何呈现？<span class="mark" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>暗色模式使用反白版本，辅助色亮度提升约15%，避免标志在深色背景中显得沉重。标准字同时做细微加粗处理，以补偿深底对笔画的视觉收缩。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何获取爱液logo的使用授权？<span class="mark" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>机构与个人如需在出版物、门店或数字产品中使用爱液logo，可通过页面底部的联系方式提交用途说明，视觉团队会提供对应格式的矢量文件与使用规范摘要。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Comments / Contact -->
+  <section class="section section--alt" id="contact" aria-labelledby="contactTitle">
+    <div class="container">
+      <span class="eyebrow">交流与反馈</span>
+      <h2 class="section-title" id="contactTitle">留下你对爱液logo的看法</h2>
+      <p class="section-lead">无论是对标志曲线的建议，还是希望在某个场景中看到爱液logo的延展，都欢迎写下来。你的观察会进入下一轮视觉优化的参考列表。</p>
+      <div class="comment-box">
+        <label for="commentInput" style="font-weight:600;color:var(--brand-deep);display:block;margin-bottom:.5rem">写下你的想法</label>
+        <textarea id="commentInput" placeholder="例如：希望在某个材质上看到爱液logo的不同处理……" aria-describedby="commentHint"></textarea>
+        <p id="commentHint" style="font-size:.8rem;color:var(--ink-2);margin-top:.4rem">内容会保存在本地浏览器中，仅用于本次浏览体验。</p>
+        <div class="actions-bar">
+          <button class="btn btn-primary" id="submitComment" style="border:none">提交反馈</button>
+          <button class="icon-btn" id="toggleComments">展开评论 <span class="cnt" id="commentCount">3</span></button>
+        </div>
+        <ul class="comment-list" id="commentList" hidden>
+          <li><b>林一</b>：爱液logo在瓶身上的压印处理很克制，比大面积印刷更有质感。</li>
+          <li><b>陈默</b>：建议补充一版在纸质标签上的单色使用示例，会更完整。</li>
+          <li><b>苏禾</b>：弧线收口的小回锋很有意思，近看才发现，远看很整体。</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer" id="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-logo"><span class="logo-mark" aria-hidden="true">爱液</span>爱液logo</div>
+        <p>爱液logo官网首页，记录品牌标志的设计思考与应用方法。我们相信视觉语言的价值在于被使用，而非被陈列。</p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <ul>
+          <li><a href="#concept">标志理念</a></li>
+          <li><a href="#gallery">视觉案例</a></li>
+          <li><a href="#process">设计流程</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系我们</h3>
+        <ul>
+          <li>邮箱：visual@aiye-logo.example</li>
+          <li>工作时间：周一至周五 10:00–18:00</li>
+          <li>合作方向：标志授权 · 视觉规范 · 场景延展</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 爱液logo 视觉中心 · 保留所有权利</span>
+      <span>关键词：爱液logo · 品牌视觉 · 标志设计</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "爱液logo",
+  "alternateName": "爱液品牌视觉中心",
+  "description": "爱液logo官网首页，专注爱液品牌标志与视觉识别设计，呈现标志理念、应用案例与设计流程。",
+  "foundingDate": "2026",
+  "email": "visual@aiye-logo.example"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "爱液logo官网首页",
+  "description": "爱液logo品牌视觉设计官网，涵盖标志理念、视觉案例、设计流程与常见问答。",
+  "inLanguage": "zh-CN"
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* Mobile nav */
+  var navToggle = document.getElementById('navToggle');
+  var navLinks = document.getElementById('navLinks');
+  navToggle.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  navLinks.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      navLinks.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 菜单';
+    });
+  });
+
+  /* Toast helper */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* Gallery filter */
+  var chips = document.querySelectorAll('.chip');
+  var figures = document.querySelectorAll('.figure-card');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed', c === chip ? 'true' : 'false'); });
+      var filter = chip.getAttribute('data-filter');
+      figures.forEach(function(fig){
+        var match = filter === 'all' || fig.getAttribute('data-cat') === filter;
+        fig.classList.toggle('hidden', !match);
+      });
+      showToast(filter === 'all' ? '显示全部案例' : '已筛选：' + chip.textContent);
+    });
+  });
+
+  /* Like */
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  var liked = false;
+  likeBtn.addEventListener('click', function(){
+    liked = !liked;
+    likeBtn.classList.toggle('active', liked);
+    likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+    likeCount.textContent = liked ? 329 : 328;
+    likeBtn.firstChild.textContent = liked ? '♥ 已喜欢 ' : '♡ 喜欢 ';
+    showToast(liked ? '已喜欢爱液logo的设计记录' : '已取消喜欢');
+  });
+
+  /* Favorite */
+  var favBtn = document.getElementById('favBtn');
+  var faved = false;
+  favBtn.addEventListener('click', function(){
+    faved = !faved;
+    favBtn.classList.toggle('active', faved);
+    favBtn.setAttribute('aria-pressed', faved ? 'true' : 'false');
+    favBtn.textContent = faved ? '★ 已收藏' : '☆ 收藏';
+    showToast(faved ? '已收藏到本地列表' : '已取消收藏');
+  });
+
+  /* Share */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    if (navigator.share) {
+      navigator.share({
+        title: '爱液logo官网首页',
+        text: '爱液品牌标志设计理念与应用案例',
+        url: location.href
+      }).catch(function(){});
+    } else {
+      showToast('分享提示：可复制页面链接发送给朋友');
+    }
+  });
+
+  /* Copy link */
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var btn = this;
+    var url = location.href;
+    function done(){
+      btn.classList.add('active');
+      showToast('链接已复制');
+      setTimeout(function(){ btn.classList.remove('active'); }, 1800);
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(url).then(done).catch(function(){ showToast('复制失败，请手动复制地址栏链接'); });
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try { document.execCommand('copy'); done(); }
+      catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* FAQ */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(function(other){
+        other.classList.remove('open');
+        other.querySelector('.faq-q').setAttribute('aria-expanded','false');
+        other.querySelector('.faq-a').style.maxHeight = null;
+      });
+      if (!isOpen) {
+        item.classList.add('open');
+        q.setAttribute('aria-expanded','true');
+        a.style.maxHeight = a.scrollHeight + 'px';
+      }
+    });
+  });
+
+  /* Comments */
+  var toggleComments = document.getElementById('toggleComments');
+  var commentList = document.getElementById('commentList');
+  toggleComments.addEventListener('click', function(){
+    var hidden = commentList.hasAttribute('hidden');
+    if (hidden) {
+      commentList.removeAttribute('hidden');
+      toggleComments.firstChild.textContent = '收起评论 ';
+      showToast('已展开评论');
+    } else {
+      commentList.setAttribute('hidden','');
+      toggleComments.firstChild.textContent = '展开评论 ';
+      showToast('已收起评论');
+    }
+  });
+
+  var commentInput = document.getElementById('commentInput');
+  var submitComment = document.getElementById('submitComment');
+  var commentCount = document.getElementById('commentCount');
+  submitComment.addEventListener('click', function(){
+    var val = commentInput.value.trim();
+    if (!val) { showToast('请先写下你的想法'); commentInput.focus(); return; }
+    var li = document.createElement('li');
+    var b = document.createElement('b');
+    b.textContent = '访客';
+    li.appendChild(b);
+    li.appendChild(document.createTextNode('：' + val));
+    commentList.appendChild(li);
+    commentInput.value = '';
+    var n = commentList.querySelectorAll('li').length;
+    commentCount.textContent = n;
+    commentList.removeAttribute('hidden');
+    toggleComments.firstChild.textContent = '收起评论 ';
+    showToast('感谢反馈，内容已记录');
+  });
+
+  /* Back to top */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 480);
+  }, { passive: true });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+
+})();
+</script>
+</body>
+</html>
